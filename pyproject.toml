@@ -1,0 +1,16 @@
+[project]
+name = "driftwatch"
+version = "0.1.0"
+description = "Production MLOps platform with drift detection and auto-retraining"
+requires-python = ">=3.11,<3.15"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
